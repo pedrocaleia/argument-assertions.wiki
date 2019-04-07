@@ -1,1 +1,1 @@
-assertNotEmpty
+* assertNotEmpty
